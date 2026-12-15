@@ -1,0 +1,14 @@
+{
+  "name": "tdl-49-no-result-messages-test",
+  "version": "1.0.0",
+  "description": "Test repo for TDL-49 — verifies correct messages shown when tools return no result",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0",
+    "@types/node": "^20.11.0"
+  }
+}
